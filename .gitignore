@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+frontend/dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python tooling and logs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw dataset (keep local until redistribution terms are verified)
+dataset/*.csv
